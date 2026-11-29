@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welcome to Utoland</title>
+<style>
+  :root {
+    --bg: #eaf3ee;
+    --ink: #17352b;
+    --hill-back: #b9d9c6;
+    --hill-mid: #8cc0a2;
+    --hill-front: #2f6a50;
+    --footer-ink: #f2faf5;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #10231c;
+      --ink: #e6f3ec;
+      --hill-back: #1d4033;
+      --hill-mid: #25533f;
+      --hill-front: #2f6a50;
+      --footer-ink: #f2faf5;
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { min-height: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 4rem 1.5rem 2rem;
+    text-align: center;
+  }
+  h1 {
+    font-weight: 400;
+    font-size: clamp(2.4rem, 8vw, 6rem);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+  }
+  .tagline {
+    margin-top: 1.25rem;
+    font-size: clamp(1.2rem, 3vw, 1.75rem);
+    font-style: italic;
+  }
+  .about {
+    margin-top: 2rem;
+    max-width: 38rem;
+    font-size: clamp(1.05rem, 2vw, 1.25rem);
+    line-height: 1.7;
+  }
+  .about p + p { margin-top: 1rem; }
+  .hills {
+    display: block;
+    width: 100%;
+    height: clamp(120px, 22vw, 240px);
+    margin-bottom: -1px;
+  }
+  footer {
+    background: var(--hill-front);
+    color: var(--footer-ink);
+    text-align: center;
+    padding: 1rem 1.5rem 1.5rem;
+    font-size: 0.95rem;
+  }
+</style>
+</head>
+<body>
+  <main>
+    <h1>Welcome to Utoland</h1>
+    <p class="tagline">Utoland is utopia for the people.</p>
+    <div class="about">
+      <p>Utoland is a new world for everybody. Here, every person has a place, a voice, and a fair chance to thrive.</p>
+      <p>We exist to help people: with the things they need every day, with the support to grow, and with a community that lifts each other up. The more people Utoland helps, the stronger it becomes for everyone.</p>
+    </div>
+  </main>
+  <svg class="hills" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 140 C200 60 380 60 560 120 S980 190 1200 90 V300 H0Z" fill="var(--hill-back)"/>
+    <path d="M0 200 C220 130 420 150 640 190 S1000 240 1200 170 V300 H0Z" fill="var(--hill-mid)"/>
+    <path d="M0 250 C260 210 480 230 700 250 S1040 280 1200 240 V300 H0Z" fill="var(--hill-front)"/>
+  </svg>
+  <footer>Copyright &copy; 2026 Utoland. All rights reserved.</footer>
+</body>
+</html>
